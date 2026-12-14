@@ -1,51 +1,51 @@
 {
- "conta": "@manhanellivascular",
- "fuso": "America/Sao_Paulo",
- "instrucoes": "Para cada item com data igual a hoje e status 'pendente', no horário indicado: se tipo for 'reel_feed', publicar como Reel no feed; se tipo for 'trial', publicar como Reel de teste (trial, só não seguidores) e, se não houver essa opção, não publicar e avisar. Usar o vídeo de video_url, a capa de capa_url e a legenda exatamente como está. Se rotulo_ia for true, aplicar o rótulo nativo de IA do Instagram. Depois, comentar no post o texto de comentario e fixar. Não mudar nada no texto.",
- "posts": [
-  {
-   "id": "2026-12-13-einstein",
-   "data": "2026-12-13",
-   "hora": "18:40",
-   "tipo": "rotular",
-   "rotulo_ia": true,
-   "status": "publicado",
-   "video_url": "https://raw.githubusercontent.com/mmanhanelli-create/VASCULAR-TAPAJOS/main/muse/2026-12-13-einstein.mp4",
-   "capa_url": "https://raw.githubusercontent.com/mmanhanelli-create/VASCULAR-TAPAJOS/main/muse/2026-12-13-einstein-capa.png",
-   "legenda": "O Einstein viveu 6 anos com a aorta embrulhada em celofane. 🧠\nEm 1948 ele descobriu um aneurisma de aorta, a maior artéria do corpo dilatada feito um balão. Naquela época não dava pra trocar esse pedaço.\n🩹 O cirurgião Rudolph Nissen envolveu o aneurisma em celofane, pra cicatriz reforçar a parede. Segurou até 1955.\nHoje a história pode ser outra: o aneurisma costuma crescer sem dor, e um ultrassom da barriga consegue achar antes de romper.\nHomem com mais de 65 que fuma ou fumou, ou quem tem caso na família: converse com seu médico sobre esse exame.\nManda pra quem curte história. 💙\n\nDr. Marcos Manhanelli · Angiologista e Cirurgião Vascular\nCRM-SP 130.132 · RQE 67.014 | CRM-PA 20.033 · RQE 9.676\nCRM-AM 14.287 · RQE 6.608 | CRM-SC 38.477 · RQE 26.229\nConteúdo produzido com IA, com a imagem e a voz do Dr. Marcos Manhanelli.\n\n#historiadamedicina #einstein #aneurisma #aorta #cirurgiavascular #santarem #sorocaba",
-   "comentario": "⚠️ ATENÇÃO: conteúdo de caráter educativo e informativo. Não substitui consulta médica nem serve como diagnóstico.\n\n💙 Pelas normas do Conselho Federal de Medicina, médicos não podem avaliar casos nem orientar tratamento pelas redes sociais. Pra cuidar do seu caso com segurança, agende uma consulta pelo WhatsApp:\n📍 Pará/Amazonas: (93) 99118-5001\n📍 Sorocaba e telemedicina (outras cidades): (15) 99855-5000",
-   "permalink": "https://www.instagram.com/reel/Dg51yB-ptxM/",
-   "media_id": "18135432523701944",
-   "nota": "Publicado como trial pelo Claude via API ~18h30. Muse: só abrir o permalink, aplicar o rótulo nativo de IA e fixar o comentário. Não publicar nada.",
-   "comentario_id": "18126321082981070",
-   "nota_muse": "Rótulo de IA aplicado e comentário fixado pelo Muse em 14/12 06h39 (task_239b9934ee42)."
-  },
-  {
-   "id": "2026-12-14-ulcera",
-   "data": "2026-12-14",
-   "hora": "19:00",
-   "tipo": "reel_feed",
-   "status": "publicado",
-   "video_url": "https://resource2.heygen.ai/video/376b58d0e42b4ecba9039f1bc2a34806/original.mp4",
-   "capa_url": "https://resource2.heygen.ai/image/50022bb2f35d4d809d860c37d2a953d8/original.png",
-   "legenda": "Qual é a pior complicação da variz? 🦵\nÉ a ferida na perna, a úlcera venosa. E ela costuma doer pouco, por isso muita gente deixa pra depois.\n📍 Aparece quase sempre na parte de dentro da perna, logo acima do tornozelo, numa pele que já vinha escura e endurecida.\n🔁 A ferida faz a pessoa travar o tornozelo, a panturrilha para de bombear o sangue de volta, e a ferida não fecha.\nPor isso, além do curativo, precisa tratar a variz e voltar a mexer o tornozelo.\nTem mancha escura ou pele dura perto do tornozelo? Procure um cirurgião vascular antes da ferida abrir.\nManda pra quem tem varizes. 💙\n\nDr. Marcos Manhanelli · Angiologista e Cirurgião Vascular\nCRM-SP 130.132 · RQE 67.014 | CRM-PA 20.033 · RQE 9.676\nCRM-AM 14.287 · RQE 6.608 | CRM-SC 38.477 · RQE 26.229\nConteúdo produzido com IA, com a imagem e a voz do Dr. Marcos Manhanelli.\n\n#varizes #ulceravenosa #feridanaperna #cirurgiavascular #santarem #sorocaba",
-   "comentario": "⚠️ ATENÇÃO: conteúdo de caráter educativo e informativo. Não substitui consulta médica nem serve como diagnóstico.\n\n💙 Pelas normas do Conselho Federal de Medicina, médicos não podem avaliar casos nem orientar tratamento pelas redes sociais. Pra cuidar do seu caso com segurança, agende uma consulta pelo WhatsApp:\n📍 Pará/Amazonas: (93) 99118-5001\n📍 Sorocaba e telemedicina (outras cidades): (15) 99855-5000",
-   "rotulo_ia": true,
-   "nota": "Muse não publicou às 19h; Claude publicou no feed pelo Windsor às ~19h25. Falta rótulo de IA, fixar comentário e story.",
-   "media_id": "18361037515168208",
-   "comentario_id": "18091586288307419",
-   "permalink": "https://www.instagram.com/reel/Dg8hDMqhG22/"
-  },
-  {
-   "id": "2026-12-15-rotular-ulcera",
-   "data": "2026-12-15",
-   "hora": "18:40",
-   "tipo": "rotular",
-   "rotulo_ia": true,
-   "status": "pendente",
-   "media_id": "18361037515168208",
-   "permalink": "https://www.instagram.com/reel/Dg8hDMqhG22/",
-   "nota": "Post já publicado pelo Claude (úlcera, 14/12). Muse: só aplicar o rótulo nativo de IA, fixar o comentário existente que começa com ⚠️ ATENÇÃO e compartilhar no story. Não publicar nada."
-  }
- ]
+  "conta": "@manhanellivascular",
+  "fuso": "America/Sao_Paulo",
+  "instrucoes": "Para cada item com data igual a hoje e status 'pendente', no horário indicado: se tipo for 'reel_feed', publicar como Reel no feed; se tipo for 'trial', publicar como Reel de teste (trial, só não seguidores) e, se não houver essa opção, não publicar e avisar. Usar o vídeo de video_url, a capa de capa_url e a legenda exatamente como está. Se rotulo_ia for true, aplicar o rótulo nativo de IA do Instagram. Depois, comentar no post o texto de comentario e fixar. Não mudar nada no texto.",
+  "posts": [
+    {
+      "id": "2026-12-13-einstein",
+      "data": "2026-12-13",
+      "hora": "18:40",
+      "tipo": "rotular",
+      "rotulo_ia": true,
+      "status": "publicado",
+      "video_url": "https://raw.githubusercontent.com/mmanhanelli-create/VASCULAR-TAPAJOS/main/muse/2026-12-13-einstein.mp4",
+      "capa_url": "https://raw.githubusercontent.com/mmanhanelli-create/VASCULAR-TAPAJOS/main/muse/2026-12-13-einstein-capa.png",
+      "legenda": "O Einstein viveu 6 anos com a aorta embrulhada em celofane. 🧠\nEm 1948 ele descobriu um aneurisma de aorta, a maior artéria do corpo dilatada feito um balão. Naquela época não dava pra trocar esse pedaço.\n🩹 O cirurgião Rudolph Nissen envolveu o aneurisma em celofane, pra cicatriz reforçar a parede. Segurou até 1955.\nHoje a história pode ser outra: o aneurisma costuma crescer sem dor, e um ultrassom da barriga consegue achar antes de romper.\nHomem com mais de 65 que fuma ou fumou, ou quem tem caso na família: converse com seu médico sobre esse exame.\nManda pra quem curte história. 💙\n\nDr. Marcos Manhanelli · Angiologista e Cirurgião Vascular\nCRM-SP 130.132 · RQE 67.014 | CRM-PA 20.033 · RQE 9.676\nCRM-AM 14.287 · RQE 6.608 | CRM-SC 38.477 · RQE 26.229\nConteúdo produzido com IA, com a imagem e a voz do Dr. Marcos Manhanelli.\n\n#historiadamedicina #einstein #aneurisma #aorta #cirurgiavascular #santarem #sorocaba",
+      "comentario": "⚠️ ATENÇÃO: conteúdo de caráter educativo e informativo. Não substitui consulta médica nem serve como diagnóstico.\n\n💙 Pelas normas do Conselho Federal de Medicina, médicos não podem avaliar casos nem orientar tratamento pelas redes sociais. Pra cuidar do seu caso com segurança, agende uma consulta pelo WhatsApp:\n📍 Pará/Amazonas: (93) 99118-5001\n📍 Sorocaba e telemedicina (outras cidades): (15) 99855-5000",
+      "permalink": "https://www.instagram.com/reel/Dg51yB-ptxM/",
+      "media_id": "18135432523701944",
+      "nota": "Publicado como trial pelo Claude via API ~18h30. Muse: só abrir o permalink, aplicar o rótulo nativo de IA e fixar o comentário. Não publicar nada.",
+      "comentario_id": "18126321082981070",
+      "nota_muse": "Rótulo de IA aplicado e comentário fixado pelo Muse em 14/12 06h39 (task_239b9934ee42)."
+    },
+    {
+      "id": "2026-12-14-ulcera",
+      "data": "2026-12-14",
+      "hora": "19:00",
+      "tipo": "reel_feed",
+      "status": "publicado",
+      "video_url": "https://resource2.heygen.ai/video/376b58d0e42b4ecba9039f1bc2a34806/original.mp4",
+      "capa_url": "https://resource2.heygen.ai/image/50022bb2f35d4d809d860c37d2a953d8/original.png",
+      "legenda": "Qual é a pior complicação da variz? 🦵\nÉ a ferida na perna, a úlcera venosa. E ela costuma doer pouco, por isso muita gente deixa pra depois.\n📍 Aparece quase sempre na parte de dentro da perna, logo acima do tornozelo, numa pele que já vinha escura e endurecida.\n🔁 A ferida faz a pessoa travar o tornozelo, a panturrilha para de bombear o sangue de volta, e a ferida não fecha.\nPor isso, além do curativo, precisa tratar a variz e voltar a mexer o tornozelo.\nTem mancha escura ou pele dura perto do tornozelo? Procure um cirurgião vascular antes da ferida abrir.\nManda pra quem tem varizes. 💙\n\nDr. Marcos Manhanelli · Angiologista e Cirurgião Vascular\nCRM-SP 130.132 · RQE 67.014 | CRM-PA 20.033 · RQE 9.676\nCRM-AM 14.287 · RQE 6.608 | CRM-SC 38.477 · RQE 26.229\nConteúdo produzido com IA, com a imagem e a voz do Dr. Marcos Manhanelli.\n\n#varizes #ulceravenosa #feridanaperna #cirurgiavascular #santarem #sorocaba",
+      "comentario": "⚠️ ATENÇÃO: conteúdo de caráter educativo e informativo. Não substitui consulta médica nem serve como diagnóstico.\n\n💙 Pelas normas do Conselho Federal de Medicina, médicos não podem avaliar casos nem orientar tratamento pelas redes sociais. Pra cuidar do seu caso com segurança, agende uma consulta pelo WhatsApp:\n📍 Pará/Amazonas: (93) 99118-5001\n📍 Sorocaba e telemedicina (outras cidades): (15) 99855-5000",
+      "rotulo_ia": true,
+      "nota": "Muse não publicou às 19h; Claude publicou no feed pelo Windsor às ~19h25. Falta rótulo de IA, fixar comentário e story.",
+      "media_id": "18361037515168208",
+      "comentario_id": "18091586288307419",
+      "permalink": "https://www.instagram.com/reel/Dg8hDMqhG22/"
+    },
+    {
+      "id": "2026-12-15-rotular-ulcera",
+      "data": "2026-12-15",
+      "hora": "18:40",
+      "tipo": "rotular",
+      "rotulo_ia": true,
+      "status": "pendente",
+      "media_id": "18361037515168208",
+      "permalink": "https://www.instagram.com/reel/Dg8hDMqhG22/",
+      "nota": "Post já publicado pelo Claude (úlcera, 14/12). Muse: só aplicar o rótulo nativo de IA, fixar o comentário existente que começa com ⚠️ ATENÇÃO e compartilhar no story. Não publicar nada."
+    }
+  ]
 }
